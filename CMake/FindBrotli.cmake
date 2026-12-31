@@ -25,10 +25,10 @@
 #
 # Input variables:
 #
-# - `BROTLI_INCLUDE_DIR`:      Absolute path to brotli include directory.
+# - `BROTLI_INCLUDE_DIR`:      #Absolute path to brotli include directory.
 # - `BROTLICOMMON_LIBRARY`:    Absolute path to `brotlicommon` library.
 # - `BROTLIDEC_LIBRARY`:       Absolute path to `brotlidec` library.
-# - `BROTLI_USE_STATIC_LIBS`:  Configure for static brotli libraries.
+ - `BROTLI_USE_STATIC_LIBS`:  Configure for static brotli libraries.
 #
 # Defines:
 #
